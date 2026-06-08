@@ -1,0 +1,19 @@
+body{
+  background:#f4f7fa;
+}
+
+.card{
+  border:none;
+  border-radius:15px;
+}
+
+.navbar-brand{
+  font-size:1.4rem;
+}
+
+.btn{
+  border-radius:10px;
+}
+.color{
+  color:#08a4dc;
+}
